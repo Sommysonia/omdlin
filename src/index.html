@@ -1,0 +1,392 @@
+<!doctype html>
+<html>
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link href="output.css" rel="stylesheet">
+  <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+  <link
+    href="https://cdn.jsdelivr.net/npm/remixicon@4.5.0/fonts/remixicon.css"
+    rel="stylesheet"
+/>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <title>Ommy-Dlin Digitals</title>
+</head>
+<body>
+
+
+  <nav class="fixed z-50 w-full bg-gradient-to-b from-teal-400 to-white text-black flex justify-between items-center px-4 h-20">
+    <!-- Logo -->
+    <div>
+      <img src="images/gray_on_trans.png" alt="Hero Background" class="h-20 w-32 object-cover">
+    </div>
+  
+    <!-- Desktop Nav Links -->
+    <ul class="hidden md:flex space-x-6 p-4 text-xl">
+      <li><a href="index.html" class="hover:underline decoration-blue-500">Home</a></li>
+      <li><a href="aboutus.html" class="hover:underline decoration-blue-500">About Us</a></li>
+      <li><a href="services.html" class="hover:underline decoration-blue-500">Services</a></li>
+      <li><a href="faq.html" class="hover:underline decoration-blue-500">FAQ</a></li>
+      <li><a href="contactus.html" class="hover:underline decoration-blue-500">Contact Us</a></li>
+    </ul>
+  
+    <!-- Hamburger Menu for Small Screens -->
+    <details class="relative md:hidden group">
+      <!-- <summary class="cursor-pointer text-3xl px-2">&#9776;</summary> -->
+       <summary class=" text-3xl px-2">&#9776;</summary>
+      <ul class="absolute right-0 mt-2 w-48 bg-white shadow-lg rounded-md py-2 text-center space-y-2 text-lg border border-gray-300 opacity-0 group-hover:opacity-100 transition-opacity duration-300 z-50">
+        <li><a href="index.html" class="block px-4 py-2 hover:bg-gray-100">Home</a></li>
+        <li><a href="aboutus.html" class="block px-4 py-2 hover:bg-gray-100">About Us</a></li>
+        <li><a href="services.html" class="block px-4 py-2 hover:bg-gray-100">Services</a></li>
+        <li><a href="faq.html" class="block px-4 py-2 hover:bg-gray-100">FAQ</a></li>
+        <li><a href="contactus.html" class="block px-4 py-2 hover:bg-gray-100">Contact Us</a></li>
+      </ul>
+    </details>
+  </nav>
+  
+
+  <header class="relative w-full h-[120vh] bg-cover bg-center bg-blend-darken bg-emerald-300" style="background-image: url('images/carousel-1.jpg.jpg');">
+    <div class="absolute inset-0 bg-black bg-opacity-50 flex flex-col items-center justify-center text-white px-4 sm:px-6 md:px-10 leading-loose text-center">
+      
+      <h2 class="text-cyan-400 text-sm sm:text-base md:text-lg font-bold" data-aos="fade-right"
+        data-aos-offset="300"
+        data-aos-easing="ease-in-sine">
+        OMMY-DLIN DIGITAL
+      </h2>
+  
+      <h3 class="font-extrabold text-base sm:text-lg md:text-xl">
+        (Advanced web & software development solution)
+      </h3>
+  
+      <h1 class="leading-10 sm:leading-[4rem] md:leading-[5rem] lg:leading-[6rem] text-3xl sm:text-4xl md:text-5xl lg:text-6xl font-extrabold text-center pb-6"
+        data-aos="flip-left"
+        data-aos-easing="ease-out-cubic"
+        data-aos-duration="2000">
+        Developing Robust And Secure <br class="hidden sm:block"> Web <br class="hidden md:block"> Application With Scalability In Mind
+      </h1>
+  
+      <h6 class="pt-5 text-lg sm:text-xl md:text-2xl text-cyan-400 font-semibold" data-aos="zoom-out-right">
+        Empower your business with cutting-edge web development, robust backend <br class="hidden sm:block"> solutions, and seamless integrations. We specialize in building scalable, secure, and <br class="hidden sm:block"> high-performance web solutions.
+      </h6>
+    </div>
+  
+    <!-- Gradient fade to white at bottom -->
+    <div class="absolute bottom-0 left-0 w-full h-32 bg-gradient-to-b from-transparent to-white"></div>
+  </header>
+   
+  <!-- innovative -->
+      
+  <section class="gap-10 flex flex-col lg:flex-row items-center pt-20 pb-20 px-4 sm:px-10 lg:px-20 bg-gradient-to-b from-white via-white to-white">
+    <!-- Left section: Image -->
+    <img src="images/about1.png.png"
+         class="w-full max-w-xs sm:max-w-sm md:max-w-md lg:max-w-sm mb-10 lg:mb-0"
+         data-aos="flip-right" data-aos-delay="300" data-aos-duration="2000">
+  
+    <!-- Right section: Content -->
+    <main class="flex flex-col items-center lg:items-start text-center lg:text-left"
+          data-aos="zoom-in" data-aos-delay="300" data-aos-duration="2000">
+      
+      <div class="flex flex-col">
+        <h3 class="pb-5 text-xl sm:text-2xl font-bold bg-gradient-to-r from-cyan-400 to-blue-600 text-transparent bg-clip-text">
+          Innovative Web & Software Development Agency
+        </h3>
+  
+        <h1 class="pb-5 text-2xl sm:text-3xl font-bold text-blue-900">
+          We Build Scalable, Secure, and <br> High-performance Web Solutions
+        </h1>
+  
+        <p class="pb-5 mt-3 font-bold text-base sm:text-lg md:text-xl bg-gradient-to-r from-lime-500 via-blue-600 to-purple-800 text-transparent bg-clip-text">
+          From custom web applications to API integrations, we deliver cutting-edge development services tailored to your business needs
+        </p>
+      </div>
+  
+      <!-- Service list -->
+      <div class="flex flex-col sm:flex-row sm:justify-between gap-6 pt-5">
+        <!-- Column 1 -->
+        <div class="space-y-4">
+          <aside class="flex items-center gap-3">
+            <img src="images/good.jpeg" class="h-10 w-10" alt="">
+            <p class="text-cyan-900 text-base sm:text-lg font-medium">Full Stack Web Development</p>
+          </aside>
+  
+          <aside class="flex items-center gap-3">
+            <img src="images/good.jpeg" class="h-10 w-10" alt="">
+            <p class="text-cyan-900 text-base sm:text-lg font-medium">Cloud & Server Deployment</p>
+          </aside>
+  
+          <aside class="flex items-center gap-3">
+            <img src="images/good.jpeg" class="h-10 w-10" alt="">
+            <p class="text-cyan-900 text-base sm:text-lg font-medium">API Development & Integration</p>
+          </aside>
+        </div>
+  
+        <!-- Column 2 -->
+        <div class="space-y-4">
+          <aside class="flex items-center gap-3">
+            <img src="images/good.jpeg" class="h-10 w-10" alt="">
+            <p class="text-cyan-900 text-base sm:text-lg font-medium">Custom Software Solutions</p>
+          </aside>
+  
+          <aside class="flex items-center gap-3">
+            <img src="images/good.jpeg" class="h-10 w-10" alt="">
+            <p class="text-cyan-900 text-base sm:text-lg font-medium">Database Design & Optimization</p>
+          </aside>
+  
+          <aside class="flex items-center gap-3">
+            <img src="images/good.jpeg" class="h-10 w-10" alt="">
+            <p class="text-cyan-900 text-base sm:text-lg font-medium">24/7 Technical Support</p>
+          </aside>
+        </div>
+      </div>
+  
+      <!-- Button -->
+      <div class="mt-8">
+        <a href="#" class="px-6 py-3 text-white font-semibold rounded-full 
+           bg-gradient-to-r from-green-400 to-purple-600 hover:opacity-90 transition">
+          LEARN MORE
+        </a>
+      </div>
+    </main>
+  </section>
+  
+       <!-- About us -->
+
+       <section class="bg-white py-16 px-4 bg-gradient-to-b from-white via-gray-300 to-gray-300">
+        <div class="max-w-6xl mx-auto grid md:grid-cols-2 gap-12 items-center">
+          <!-- Text Content -->
+          <div  data-aos="zoom-in-right" data-aos-delay="300" data-aos-duration="2000">
+            <h1 class="text-2xl font-bold text-gray-900 mb-4">About Us</h1>
+            <h2 class="text-4xl font-bold mb-4 bg-gradient-to-r from-lime-500 via-blue-600 to-purple-800 text-transparent bg-clip-text">Empowering Digital Growth,<br> One Solution at a Time</h2>
+            <p class="text-xl text-gray-950 mb-4">
+              Hello! We’re a creative-driven team passionate about clean code, bold design, and meaningful visual storytelling. From crafting immersive web experiences to designing impactful digital products and capturing compelling visuals, we approach every project with strategic focus, creative energy, and an unwavering attention to detail.
+            </p>
+            <p class="text-gray-950 text-xl mb-6">
+              Our journey has led us through the worlds of UI/UX design, full-stack development, and professional photography. We thrive on collaborating with teams and clients to create work that is both functional and visually compelling.
+
+
+            </p>
+            <a href="#contact" class="inline-block mt-4 px-6 py-3 bg-blue-600 text-white font-semibold rounded-lg shadow hover:bg-blue-700 transition">
+              Let’s Work Together
+            </a>
+          </div>
+      
+          <!-- Video Placeholder -->
+          <div>
+            <div class="aspect-w-16 aspect-h-9 rounded-xl overflow-hidden shadow-lg bg-gray-200">
+              <!-- Replace src with your video or embed iframe -->
+              <video controls autoplay loop muted playsinline class="w-full h-full object-cover">
+                <source src="images/candle.mp4" type="video/mp4">
+                Your browser does not support the video tag.
+              </video>
+            </div>
+            
+          </div>
+        </div>
+      </section>
+      
+<!-- contact us -->
+      
+<main class="font-sans min-h-screen flex items-center justify-center p-6 bg-gradient-to-b from-gray-300 via-gray-300 to-teal-400 ">
+  <div class="w-full lg:max-w-full max-w-xl p-8 rounded-lg text-black">
+    
+    <!-- Heading -->
+    <h2 class="text-2xl lg:text-3xl font-bold mb-8">Contact-Us Form</h2>
+    
+    <!-- Form -->
+    <form class="space-y-6">
+      <!-- Full Name -->
+      <div>
+        <label class="block text-sm italic mb-1">Full Name</label>
+        <input 
+          type="text" 
+          placeholder="Enter your full name"
+          class="w-full border-b border-white bg-transparent placeholder-gray-600 focus:outline-none"
+        />
+      </div>
+
+      <!-- Email -->
+      <div>
+        <label class="block text-sm italic mb-1">Email Address</label>
+        <input 
+          type="email" 
+          placeholder="example@email.com"
+          class="w-full border-b border-white bg-transparent placeholder-gray-600 focus:outline-none"
+        />
+      </div>
+
+      <!-- Subject -->
+      <div>
+        <label class="block text-sm italic mb-1">Subject</label>
+        <input 
+          type="text" 
+          placeholder="Your subject here"
+          class="w-full border-b border-white bg-transparent placeholder-gray-600 focus:outline-none"
+        />
+      </div>
+
+      <!-- Message -->
+      <div>
+        <label class="block text-sm italic mb-1">Your Message</label>
+        <textarea 
+          rows="4" 
+          placeholder="Write your message..."
+          class="w-full border-b border-white bg-transparent placeholder-gray-600 focus:outline-none"
+        ></textarea>
+      </div>
+
+      <!-- Submit Button -->
+      <div class="pt-4">
+        <button 
+          type="submit"
+          class="bg-gradient-to-r from-green-400 to-purple-500 text-white font-semibold py-2 px-6 rounded-full hover:opacity-90 transition duration-300"
+        >
+          SEND MESSAGE
+        </button>
+      </div>
+    </form>
+  </div>
+</main>
+
+      
+      
+<!-- our achievement -->
+       
+
+    <section class="container-4 bg-gradient-to-b from-teal-400 via-slate-700 to-[#181f57] pb-10 px-4 sm:px-6 lg:px-20">
+      <!-- Heading Section -->
+      <main class="flex flex-col items-center text-center pt-24 space-y-6" data-aos="zoom-in" data-aos-delay="100" data-aos-duration="2000">
+        <h3 class="text-black font-bold text-xl sm:text-2xl leading-8 sm:leading-10">Our Achievement</h3>
+        <h1 class="text-2xl sm:text-4xl font-extrabold leading-tight bg-gradient-to-r from-lime-800 via-blue-600 to-purple-800 text-transparent bg-clip-text">
+          Development & Tech Stats
+        </h1>
+        <p class="text-white font-semibold text-base sm:text-xl leading-7 sm:leading-10">
+          From custom software to enterprise solutions, we've built a strong <br class="hidden sm:inline"> foundation in the world of web development
+        </p>
+      </main>
+    
+      <!-- Stat Boxes Section -->
+      <main class="flex flex-col sm:flex-row flex-wrap items-center justify-center gap-10 sm:gap-16 mt-16 sm:mt-24">
+        <!-- Box 1 -->
+        <div class="bg-gray-300 pt-10 rounded-3xl text-center w-64 h-60 flex flex-col items-center justify-center border-2 border-teal-600"
+             data-aos="flip-up" data-aos-delay="100" data-aos-duration="2000">
+          <img src="images/i2.png.png" alt="Experience Icon" class="mb-4 h-12 bg-teal-600">
+          <h3 class="text-xl font-semibold">API Integrations</h3>
+          <p class="text-3xl sm:text-4xl font-bold">345</p>
+        </div>
+    
+        <!-- Box 2 -->
+        <div class="bg-gradient-to-r from-teal-500 via-blue-700 to-violet-700 pt-10 rounded-3xl text-center w-64 h-60 flex flex-col items-center justify-center border-2 border-teal-600 sm:mt-28"
+             data-aos="flip-up" data-aos-delay="400" data-aos-duration="2000">
+          <img src="images/i3.png.png" alt="Cloud Deployments Icon" class="mb-4 h-12 bg-teal-600">
+          <h3 class="text-xl font-semibold">Cloud Deployments</h3>
+          <p class="text-3xl sm:text-4xl font-bold">230</p>
+        </div>
+    
+        <!-- Box 3 -->
+        <div class="bg-gray-300 pt-10 rounded-3xl shadow-md text-center w-64 h-60 flex flex-col items-center justify-center border-2 border-teal-600"
+             data-aos="flip-up" data-aos-delay="700" data-aos-duration="2000">
+          <img src="images/i4.png.png" alt="Satisfied Clients Icon" class="mb-4 h-12 bg-teal-600">
+          <h3 class="text-xl font-semibold">Satisfied Clients</h3>
+          <p class="text-3xl sm:text-4xl font-bold">800</p>
+        </div>
+    
+        <!-- Box 4 -->
+        <div class="bg-gradient-to-r from-teal-500 via-blue-700 to-violet-700 pt-10 rounded-3xl text-center w-64 h-60 flex flex-col items-center justify-center border-2 border-teal-600 sm:mt-28"
+             data-aos="flip-up" data-aos-delay="1000" data-aos-duration="2000">
+          <img src="images/i1.png.png" alt="Projects Done Icon" class="mb-4 h-12 bg-teal-600">
+          <h3 class="text-xl font-semibold">Web Apps Developed</h3>
+          <p class="text-3xl sm:text-4xl font-bold">1150</p>
+        </div>
+      </main>
+    </section>
+    
+
+
+  
+    
+<!-- footer -->
+    <footer class="bg-[#181f57] text-gray-300 px-6 py-10 flex flex-col space-y-10">
+      <!-- Top Section -->
+      <div class="flex flex-col lg:flex-row items-start lg:items-center justify-between gap-10 lg:gap-24">
+        <!-- Logo & Description -->
+        <div class="flex flex-col items-start space-y-4 max-w-sm">
+          <img src="images/gray_on_trans.png" alt="logo" class="w-32">
+          <h3 class="text-lg text-teal-300 font-bold">OMMY_DLIN DIGITALS:</h3>
+          <p class="font-bold">Providing innovative solutions with excellence <br> and commitment to our clients.</p>
+        </div>
+    
+        <!-- Address -->
+        <div class="max-w-xs">
+          <h2 class="text-teal-300 text-xl font-semibold mb-4">Address</h2>
+          <ul class="space-y-2 text-sm">
+            <li><strong>2 Ogene Street,<br>UNIZIK Tempsite,<br>Awka Nigeria</strong></li>
+            <li><strong>Phone: 07030638243 / 07044466718</strong></li>
+            <li><strong>Email: dilinyedicksona@gmail.com</strong></li>
+          </ul>
+        </div>
+    
+        <!-- Legacy -->
+        <div>
+          <h2 class="text-teal-300 font-semibold text-xl mb-4">Legacy</h2>
+          <ul class="space-y-2">
+            <li><a href="#" class="hover:underline font-bold">Privacy Policy</a></li>
+            <li><a href="#" class="hover:underline font-bold">Terms of Use</a></li>
+            <li><a href="#" class="hover:underline font-bold">Regulations</a></li>
+          </ul>
+        </div>
+    
+        <!-- Newsletter -->
+        <div class="w-full lg:w-[350px]">
+          <h2 class="text-xl font-semibold text-teal-300 mb-2">Newsletter</h2>
+          <p class="mb-4 font-bold">
+            Don't miss out on the latest digital <br class="hidden sm:inline"> marketing insights, expert tips, and exclusive offers.
+          </p>
+          <form class="flex flex-col sm:flex-row items-stretch sm:items-center">
+            <input type="email"
+                   placeholder="Your email"
+                   class="w-full px-4 py-3 rounded-md sm:rounded-l-md border border-gray-600 text-gray-200 bg-[#0f0000] placeholder-gray-500 focus:outline-none focus:ring-2 focus:ring-teal-500">
+            <button type="submit"
+                    class="mt-3 sm:mt-0 sm:ml-2 px-6 py-3 bg-teal-600 hover:bg-teal-700 text-white font-semibold rounded-md">
+              Subscribe
+            </button>
+          </form>
+        </div>
+      </div>
+    
+      <!-- Bottom Section -->
+      <div class="flex flex-col sm:flex-row justify-between items-center mt-6 border-t pt-4 gap-4 text-center sm:text-left">
+        <!-- Copyright -->
+        <p class="text-sm text-gray-400">
+          © 2010 - 2025 OMMY-DLIN DIGITALS. All Rights Reserved
+        </p>
+    
+        <!-- Socials -->
+        <div class="flex flex-col sm:flex-row sm:items-center space-y-2 sm:space-y-0 sm:space-x-4">
+          <h3>Socials:</h3>
+          <div class="flex flex-wrap gap-3 text-lg">
+            <a href="https://www.facebook.com/"><i class="ri-facebook-circle-fill"></i></a>
+            <a href="https://x.com/"><i class="ri-twitter-fill"></i></a>
+            <a href="https://pinterest.com/"><i class="ri-pinterest-line"></i></a>
+            <a href="https://www.instagram.com/"><i class="ri-instagram-line"></i></a>
+            <a href="https://github.com/"><i class="ri-github-fill"></i></a>
+            <a href="https://www.linkedin.com/"><i class="ri-linkedin-box-fill"></i></a>
+            <a href="https://www.youtube.com/"><i class="ri-youtube-line"></i></a>
+            <a href="https://www.tiktok.com/"><i class="ri-tiktok-line"></i></a>
+            <a href="https://www.discord.com/"><i class="ri-discord-line"></i></a>
+            <a href="https://www.medium.com/"><i class="ri-medium-line"></i></a>
+          </div>
+        </div>
+      </div>
+    </footer>
+    
+
+
+
+
+</body>
+<script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+<script>
+  AOS.init();
+</script>
+</html>
